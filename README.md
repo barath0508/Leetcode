@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/barath0508/Leetcode/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [3474-lexicographically-smallest-generated-string](https://github.com/barath0508/Leetcode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/barath0508/Leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/barath0508/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -209,6 +210,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3643-flip-square-submatrix-vertically](https://github.com/barath0508/Leetcode/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/barath0508/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
